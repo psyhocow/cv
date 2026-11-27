@@ -10,7 +10,7 @@
     <meta property="og:type" content="website">
     <title>Yegor Shevnin — Cybersecurity CV</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261127">
-    <link rel="stylesheet" href="styles.css?v=20261127">
+    <link rel="stylesheet" href="styles.css?v=20261127b">
     <script src="main.js" defer></script>
   </head>
   <body>
@@ -42,10 +42,22 @@
               <a class="button button-quiet" href="https://github.com/psyhocow" target="_blank" rel="noreferrer">GitHub profile</a>
             </div>
           </div>
-          <aside class="focus-panel" aria-label="Current cybersecurity focus">
-            <p class="focus-label">Current direction</p>
-            <h2>Blue Team</h2>
-            <p>Building skills in Linux, monitoring, investigation, and incident response.</p>
+          <aside class="terminal-panel" aria-label="Cybersecurity field notes terminal">
+            <div class="terminal-bar">
+              <div class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <p class="terminal-title">field-notes — zsh</p>
+              <span class="terminal-mark" aria-hidden="true">◇</span>
+            </div>
+            <div class="terminal-body">
+              <p class="terminal-command"><span class="terminal-prompt">yegor@astana:~ $</span> whoami</p>
+              <p class="terminal-output">Cybersecurity undergraduate</p>
+              <p class="terminal-command"><span class="terminal-prompt">yegor@astana:~ $</span> focus --current</p>
+              <p class="terminal-output"><span class="terminal-accent">Blue Team</span> / Linux / security labs</p>
+              <p class="terminal-command"><span class="terminal-prompt">yegor@astana:~ $</span> practice --platforms</p>
+              <p class="terminal-output">OverTheWire · picoCTF<br>pwn.college · Hack The Box</p>
+              <p class="terminal-command terminal-last"><span class="terminal-prompt">yegor@astana:~ $</span> <span class="terminal-cursor" aria-hidden="true"></span></p>
+            </div>
+            <div class="terminal-status"><span>Learning / Building / Competing</span><span>AST · KZ</span></div>
           </aside>
         </section>
 
@@ -145,7 +157,13 @@
 
         <section class="contact-section" id="contact" aria-labelledby="contact-title">
           <div class="section-wrap contact-inner">
-            <div><h2 id="contact-title">Let’s talk about security</h2></div>
+            <div class="contact-copy">
+              <h2 id="contact-title">Let’s talk about security</h2>
+              <div class="contact-details" aria-label="Contact details">
+                <a href="tel:+77785814992">+7 778 581 49 92</a>
+                <a href="mailto:contact@shevn.in">contact@shevn.in</a>
+              </div>
+            </div>
             <a class="button button-primary" href="https://github.com/psyhocow" target="_blank" rel="noreferrer">Connect on GitHub</a>
           </div>
         </section>
