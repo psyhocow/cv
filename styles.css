@@ -10,7 +10,7 @@
   --page-width: 1600px;
 }
 
-* { box-sizing: border-box; font-family: 'Times New Roman' !important; }
+* { box-sizing: border-box; font-family: 'Times New Roman', Times, 'Noto Serif', Georgia, serif !important; }
 html { scroll-behavior: smooth; scroll-padding-top: 96px; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-size: clamp(20px, 1.25vw, 22px); line-height: 1.65; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
